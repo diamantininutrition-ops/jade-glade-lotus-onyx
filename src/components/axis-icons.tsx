@@ -2,6 +2,8 @@ function AxisMark({ src }: { src: string }) {
   return (
     <img
       src={src}
+      loading="lazy"
+      decoding="async"
       alt=""
       className="size-16 object-contain sm:size-20 lg:size-24"
       aria-hidden="true"

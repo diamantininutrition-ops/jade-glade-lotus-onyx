@@ -10,6 +10,8 @@ export function BlockMark() {
         </p>
         <img
           src="/logo-mark.png"
+          loading="lazy"
+          decoding="async"
           alt=""
           className="mx-auto mt-6 h-52 w-auto sm:h-72 lg:mt-8 lg:h-[25rem]"
         />

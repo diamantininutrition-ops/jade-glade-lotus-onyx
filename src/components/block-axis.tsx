@@ -22,6 +22,8 @@ function Bolt({ flip = false }: { flip?: boolean }) {
     <div className="hidden h-full items-center justify-center lg:flex">
       <img
         src="/bolt-ref.png"
+        loading="lazy"
+        decoding="async"
         alt=""
         className="h-[69%] w-auto max-w-full object-contain"
         style={flip ? { transform: "scaleX(-1)" } : undefined}

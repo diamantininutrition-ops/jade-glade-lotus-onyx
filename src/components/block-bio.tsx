@@ -11,6 +11,8 @@ export function BlockBio() {
         <div className="mx-auto mb-8 h-px w-12 bg-gold lg:mb-12" aria-hidden="true" />
         <img
           src="/logo.png"
+          loading="lazy"
+          decoding="async"
           alt="Logo STRONGDIET, nutrition du sport"
           className="mx-auto mb-8 h-28 w-auto sm:h-36 lg:mb-14 lg:h-48"
         />
