@@ -40,6 +40,8 @@ export function BlockWhy() {
         </div>
         <img
           src="/athlete.jpg"
+          loading="lazy"
+          decoding="async"
           alt="Athlète se préparant à un entraînement de musculation avec un kettlebell, accompagnement en nutrition du sport STRONGDIET"
           className="h-52 w-full object-cover object-bottom lg:h-full lg:min-h-96 lg:w-full lg:object-center"
         />
