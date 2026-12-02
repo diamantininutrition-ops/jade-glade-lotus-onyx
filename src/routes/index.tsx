@@ -16,6 +16,48 @@ const title = "Nutrition du sport | STRONGDIET";
 const description =
   "La nutrition du sportif pensée pour le haut niveau. Analyse, individualisation et accompagnement. Valentin DIAMANTINI, Nutritionniste du sport.";
 
+const siteUrl = "https://www.strongdiet-nutrition.com/";
+
+const structuredData = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfessionalService",
+      "@id": `${siteUrl}#service`,
+      name: "STRONGDIET",
+      url: siteUrl,
+      description,
+      telephone: "+33782593110",
+      address: {
+        "@type": "PostalAddress",
+        streetAddress: "5 rue Xavier Roussel",
+        postalCode: "57050",
+        addressLocality: "Metz",
+        addressCountry: "FR",
+      },
+      founder: { "@id": `${siteUrl}#valentin-diamantini` },
+      sameAs: ["https://diamantini-nutrition.fr/", "https://www.instagram.com/strongdiet_nutrition/"],
+    },
+    {
+      "@type": "Person",
+      "@id": `${siteUrl}#valentin-diamantini`,
+      name: "Valentin DIAMANTINI",
+      jobTitle: "Diététicien nutritionniste du sport",
+      url: siteUrl,
+      telephone: "+33782593110",
+      address: {
+        "@type": "PostalAddress",
+        streetAddress: "5 rue Xavier Roussel",
+        postalCode: "57050",
+        addressLocality: "Metz",
+        addressCountry: "FR",
+      },
+      worksFor: { "@id": `${siteUrl}#service` },
+      sameAs: ["https://diamantini-nutrition.fr/", "https://www.instagram.com/strongdiet_nutrition/"],
+    },
+  ],
+};
+
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
@@ -25,6 +67,12 @@ export const Route = createFileRoute("/")({
       { property: "og:description", content: description },
     ],
     links: [{ rel: "canonical", href: "https://www.strongdiet-nutrition.com/" }],
+    scripts: [
+      {
+        type: "application/ld+json",
+        children: JSON.stringify(structuredData),
+      },
+    ],
   }),
   component: Home,
 });
