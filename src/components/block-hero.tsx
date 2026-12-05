@@ -37,8 +37,13 @@ export function BlockHero() {
 
         <div className="flex justify-center bg-ink pb-10 pt-1 lg:min-h-dvh lg:items-center lg:pb-12 lg:pt-20">
           <img
-            src="/portrait.png"
+            src="/portrait.webp"
+            srcSet="/portrait-384.webp 384w, /portrait-576.webp 576w, /portrait.webp 768w"
+            sizes="(min-width: 1024px) 384px, (min-width: 640px) 235px, 213px"
+            width={768}
+            height={1152}
             alt="Valentin Diamantini, nutritionniste du sport"
+            fetchPriority="high"
             className="h-80 w-auto max-w-full object-contain object-top sm:h-88 lg:h-[36rem]"
           />
         </div>

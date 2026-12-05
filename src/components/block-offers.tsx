@@ -152,7 +152,7 @@ export function BlockOffers() {
             </p>
           </div>
           <a
-            href="/preparation-a2p"
+            href="/preparation-a2p/"
             target="_blank"
             rel="noopener noreferrer"
             className="mt-4 flex h-14 items-center justify-center gap-2 rounded-xl bg-mustard text-base font-semibold text-ink hover:opacity-90"

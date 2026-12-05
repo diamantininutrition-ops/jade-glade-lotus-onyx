@@ -39,8 +39,12 @@ export function BlockWhy() {
           </p>
         </div>
         <img
-          src="/athlete.jpg"
+          src="/athlete.webp"
           alt="Athlète se préparant à un entraînement de musculation avec un kettlebell, accompagnement en nutrition du sport STRONGDIET"
+          width={781}
+          height={1040}
+          loading="lazy"
+          decoding="async"
           className="h-52 w-full object-cover object-bottom lg:h-full lg:min-h-96 lg:w-full lg:object-center"
         />
       </div>

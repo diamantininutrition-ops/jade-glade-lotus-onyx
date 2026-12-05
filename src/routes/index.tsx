@@ -18,13 +18,47 @@ const description =
 
 export const Route = createFileRoute("/")({
   head: () => ({
+    links: [{ rel: "canonical", href: "https://www.strongdiet-nutrition.com/" }],
     meta: [
       { title: "Nutritionniste du sport | STRONGDIET" },
       { name: "description", content: description },
       { property: "og:title", content: title },
       { property: "og:description", content: description },
+      {
+        "script:ld+json": {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "ProfessionalService",
+              "@id": "https://www.strongdiet-nutrition.com/#strongdiet",
+              name: "StrongDiet",
+              url: "https://www.strongdiet-nutrition.com/",
+              telephone: "+33782593110",
+              address: {
+                "@type": "PostalAddress",
+                streetAddress: "5 rue Xavier Roussel",
+                postalCode: "57050",
+                addressLocality: "Metz",
+                addressCountry: "FR",
+              },
+              founder: { "@id": "https://www.strongdiet-nutrition.com/#valentin" },
+            },
+            {
+              "@type": "Person",
+              "@id": "https://www.strongdiet-nutrition.com/#valentin",
+              name: "Valentin DIAMANTINI",
+              jobTitle: "Diététicien nutritionniste du sport",
+              worksFor: { "@id": "https://www.strongdiet-nutrition.com/#strongdiet" },
+              sameAs: [
+                "https://diamantini-nutrition.fr/",
+                "https://www.instagram.com/strongdiet_nutrition/",
+                "https://www.doctolib.fr/dieteticien/metz/valentin-diamantini",
+              ],
+            },
+          ],
+        },
+      },
     ],
-    links: [{ rel: "canonical", href: "https://www.strongdiet-nutrition.com/" }],
   }),
   component: Home,
 });

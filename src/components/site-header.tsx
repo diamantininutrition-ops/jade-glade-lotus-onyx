@@ -11,7 +11,13 @@ function scrollTo(id: string) {
 function Brand() {
   return (
     <>
-      <img src="/logo-header.png" alt="" className="h-8 w-auto shrink-0 sm:h-11" />
+      <img
+        src="/logo-header.webp"
+        alt=""
+        width={116}
+        height={88}
+        className="h-8 w-auto shrink-0 sm:h-11"
+      />
       <span className="font-display text-[0.62rem] font-semibold leading-tight tracking-tight sm:text-sm md:text-base">
         STRONGDIET - Nutrition du sportif
       </span>

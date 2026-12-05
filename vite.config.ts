@@ -168,7 +168,7 @@ export default defineConfig(({ command, isPreview }) => ({
     tailwindcss(),
     tanstackStart({
       prerender: { enabled: true, crawlLinks: true },
-      pages: [{ path: "/contact" }],
+      pages: [{ path: "/contact/" }],
     }),
     ...(command === "build" || isPreview
       ? [

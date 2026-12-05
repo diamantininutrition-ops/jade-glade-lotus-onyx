@@ -23,6 +23,10 @@ function Bolt({ flip = false }: { flip?: boolean }) {
       <img
         src="/bolt-ref.png"
         alt=""
+        width={206}
+        height={409}
+        loading="lazy"
+        decoding="async"
         className="h-[69%] w-auto max-w-full object-contain"
         style={flip ? { transform: "scaleX(-1)" } : undefined}
       />

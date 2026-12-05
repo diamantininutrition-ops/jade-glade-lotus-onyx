@@ -231,7 +231,7 @@ export function BlockContact() {
                 </p>
                 <p className="mt-1 pl-8">
                   <Link
-                    to="/confidentialite"
+                    to="/confidentialite/"
                     className="text-sm font-semibold text-mustard underline underline-offset-4"
                   >
                     voir la politique de confidentialité

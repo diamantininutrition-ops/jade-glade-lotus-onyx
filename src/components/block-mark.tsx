@@ -9,8 +9,12 @@ export function BlockMark() {
           Performance & nutrition
         </p>
         <img
-          src="/logo-mark.png"
+          src="/logo-mark.webp"
           alt=""
+          width={764}
+          height={589}
+          loading="lazy"
+          decoding="async"
           className="mx-auto mt-6 h-52 w-auto sm:h-72 lg:mt-8 lg:h-[25rem]"
         />
       </div>

@@ -225,7 +225,7 @@ export function PreparationPage() {
                 </label>
                 <p className="mt-2 pl-8 text-sm text-white/80">
                   En savoir plus sur notre{" "}
-                  <Link to="/confidentialite" className="text-[#e10600] underline underline-offset-2">
+                  <Link to="/confidentialite/" className="text-[#e10600] underline underline-offset-2">
                     politique de confidentialité
                   </Link>
                   .
