@@ -90,7 +90,7 @@ function GoogleStars({ className = "size-4" }: { className?: string }) {
 
 function Stars() {
   return (
-    <p className="flex gap-1 text-gold" aria-label="5 sur 5">
+    <p className="flex gap-1 text-gold" role="img" aria-label="5 sur 5">
       {Array.from({ length: 5 }, (_, index) => (
         <svg key={index} viewBox="0 0 20 20" className="size-4" aria-hidden="true">
           <path
@@ -229,7 +229,7 @@ export function BlockReviews() {
                       <span aria-hidden="true"> · </span>
                       {review.sport ? <Sport sport={review.sport} /> : null}
                     </p>
-                    <p className="mt-2" aria-label="5 sur 5">
+                    <p className="mt-2" role="img" aria-label="5 sur 5">
                       <GoogleStars className="size-3.5" />
                     </p>
                   </div>
